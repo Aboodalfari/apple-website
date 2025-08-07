@@ -1,0 +1,135 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.container{
+    background: black;
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+header{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width: 80%;
+   margin: auto;
+   padding: 20px 0;
+
+}
+.logo{
+    width: 40px;
+}
+span{
+    width: 30px;
+    height: 30px;
+    color: white;
+    display: none;
+    cursor: pointer;
+    z-index: 11111;
+}
+hr{
+    margin: 4px auto;
+    height: 2px;
+    background-color: white;
+    border-radius: 10px;
+}
+@media  (max-width: 1024px){
+    ul {
+        display: flex;
+        position: absolute;
+        align-items: start;
+        flex-direction: column;
+        text-align: center;
+        font-size: 1.5rem;
+        width:50%;
+        height: 100vh;
+        top: 0;
+        bottom: 0;
+        right: -450px;
+        background-color: #247ec8;
+        z-index: 11111;
+        padding-top: 150px;
+        transition: 0.4s ease-in-out;
+    }
+    li{
+        margin: 20px;
+    }
+    span{
+        display: block;
+    }
+    .active{
+        right: 0px;
+    }
+
+}
+ul li{
+ display: inline-block;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+    margin:0  10px ;
+
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+}
+.content .text{
+    width: 40%;
+    color: white;
+}
+.content .text h2{
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.content .text p{
+    font-size: 18px;
+    margin: 20px 0;
+
+}
+.content .text a{
+    text-decoration: none;
+    color: black;
+    background: white;
+    padding: 10px;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: bold
+}
+.content .text a:hover{
+    background-color: rgb(211, 211, 211);
+}
+.image img{
+    max-width:250px;
+ 
+}
+.option {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+   
+    
+}
+.option img{
+    width: 50px;
+    margin: 0 5px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.option_image{
+
+}
+.option img:hover{
+    transform: scale(1.1);
+}
+
